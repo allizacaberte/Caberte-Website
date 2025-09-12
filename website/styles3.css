@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+:root {
+    --bg-color: #120425;
+    --second-bg-color: #401861;
+    --text-color: white;
+    --main-color: #DEBA9D;
+    --third-bg-color: #6f4c5b;
+}
+
+html {
+    font-size: 62.5%
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(var(--text-color));
+}
+
+/*NAVIGATION BAR WITH NAME AS LOGO*/
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 9%;
+    display: flex;
+    background-color: transparent;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.navbar a {
+    font-size: 18px;
+    color: var(--text-color);
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+}
+
+.navbar a:hover, 
+.navbar a.active {
+    color: var(--main-color);
+}
+
+section {
+    min-height: 100vh;
+    padding: 10rem 9% 2rem;
+}
+
+/*SECTION 1: INTRO*/
+
+.chronicles {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 9%;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("background/chronicles-back.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.chronicles-content h1 {
+    font-size: 5.6rem;
+    font-weight: 700;
+    line-height: 1.3;
+    align-items: center;
+    color: var(--main-color);
+}
+
+.chronicles-content h3 {
+    font-size: 3.2rem;
+    font-weight: 500;
+    color: var(--main-color);
+}
+
+.chronicles-content p {
+    font-size: 1.6rem;
+    margin: 1rem 0 4rem;
+    color: var(--main-color);
+}
+
+/*SECTION 2: COOKING*/
+
+.cooking h2 {
+    font-size: 5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--main-color);
+}
+
+.cooking h4 {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--main-color);
+}
+
+.cooking p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.cooking-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.cooking-container .cooking-box {
+    position: relative;
+    border-radius: 2rem;
+    box-shadow: 0 0 1rem var(--second-bg-color);
+    overflow: hidden;
+    display: flex;
+}
+
+.cooking-box img {
+    width: 100%
+}
+
+.cooking-box:hover img {
+    transform: scale(1.1rem);
+}
+
+.cooking-box .cooking-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, .1), var(--bg-color));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 4rem;
+    transform: translateY(100%);
+    transition: .5s ease;
+}
+
+.cooking-box:hover .cooking-layer {
+    transform: translateY(0);
+}
+
+.cooking-layer h4 {
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+/*PHOTO STYLE*/
+
+.photo h2 {
+    font-size: 5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--main-color);
+}
+
+.photo p {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--main-color);
+}
+
+.photo-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.photo-container .photo-box {
+    position: relative;
+    border-radius: 2rem;
+    box-shadow: 0 0 1rem var(--second-bg-color);
+    overflow: hidden;
+    display: flex;
+}
+
+.photo-box img {
+    width: 100%
+}
+
+.photo-box:hover img {
+    transform: scale(1.1rem);
+}
+
+.photo-box .photo-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, .1), var(--bg-color));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 4rem;
+    transform: translateY(100%);
+    transition: .5s ease;
+}
+
+.photo-box:hover .photo-layer {
+    transform: translateY(0);
+}
+
+.photo-layer h4 {
+    font-size: 1.5rem;
+    color: var(--text-color);
+}
+
+/*ART STYLE*/
+
+.art h2 {
+    font-size: 5rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--main-color);
+}
+
+.art p {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--main-color);
+}
+
+.art-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.art-container .art-box {
+    position: relative;
+    border-radius: 2rem;
+    box-shadow: 0 0 1rem var(--second-bg-color);
+    overflow: hidden;
+    display: flex;
+}
+
+.art-box img {
+    width: 100%
+}
+
+.art-box:hover img {
+    transform: scale(1.1rem);
+}
+
+.art-box .art-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, .1), var(--bg-color));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 4rem;
+    transform: translateY(100%);
+    transition: .5s ease;
+}
+
+.art-box:hover .art-layer {
+    transform: translateY(0);
+}
+
+.art-layer h4 {
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+/*FOOTER STYLE*/
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 2rem 9%;
+    background: var(--second-bg-color);
+}
+
+.footer-text p {
+    font-size: 1.6rem;
+    color: var(--text-color);
+}
+
+.footer-iconTop a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: .8rem;
+    background: var(--third-bg-color);
+    border: .2rem solid var(--third-bg-color);
+    border-radius: .6rem;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.footer-iconTop a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: var(--bg-color);
+    z-index: -1;
+    transition: .5s;
+}
+
+.footer-iconTop a:hover::before {
+    width: 100%;
+}
+
+.footer-iconTop a i {
+    font-size: 2.4 rem;
+    color: var(--text-color);
+    transition: .5s;
+}
+
+.footer-iconTop a:hover i {
+    color: var(--main-color);
+}
